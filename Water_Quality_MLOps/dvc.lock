@@ -1,0 +1,74 @@
+schema: '2.0'
+stages:
+  prepare:
+    cmd: python src/prepare.py
+    deps:
+    - path: data/raw/water_potability.csv
+      hash: md5
+      md5: a5eeae83d792e40da6c2f9e1eab945fc
+      size: 525187
+    - path: params.yaml
+      hash: md5
+      md5: a1d7e9af9a79664dad2f68492d09dab0
+      size: 76
+    - path: src/prepare.py
+      hash: md5
+      md5: e09848c1c66422c4c225d68b118d984c
+      size: 1346
+    outs:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 49097cdbb307ca961daed2539ffce3ce
+      size: 109955
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 5749aa0098ffb50875acde9e0732c3e9
+      size: 438934
+  train:
+    cmd: python src/train.py
+    deps:
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 5749aa0098ffb50875acde9e0732c3e9
+      size: 438934
+    - path: params.yaml
+      hash: md5
+      md5: a1d7e9af9a79664dad2f68492d09dab0
+      size: 76
+    - path: src/train.py
+      hash: md5
+      md5: 94a90b59c8fa76d82a6a3140f5c375b4
+      size: 1979
+    outs:
+    - path: models/model.joblib
+      hash: md5
+      md5: 932a8b798a0787d292b2baec7dd84016
+      size: 3061595
+    - path: reports/best_model.json
+      hash: md5
+      md5: 6bb47dad8f5c60c8e70e2d0e125d6e81
+      size: 63
+  evaluate:
+    cmd: python src/evaluate.py
+    deps:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 49097cdbb307ca961daed2539ffce3ce
+      size: 109955
+    - path: models/model.joblib
+      hash: md5
+      md5: 932a8b798a0787d292b2baec7dd84016
+      size: 3061595
+    - path: src/evaluate.py
+      hash: md5
+      md5: ba69db75ca68c87aecbbe613418ffbd4
+      size: 1389
+    outs:
+    - path: reports/confusion_matrix.png
+      hash: md5
+      md5: e6cdffa997b8866646f2f2ede9c48915
+      size: 32348
+    - path: reports/metrics.json
+      hash: md5
+      md5: 079017aa0cfd2e7d55bd3baabed241a8
+      size: 102

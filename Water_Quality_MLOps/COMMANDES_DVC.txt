@@ -1,0 +1,31 @@
+COMMANDES DVC — ORDRE D'EXECUTION
+
+1. git init
+2. git add .
+3. git commit -m "Initialisation du projet"
+4. dvc init
+5. git add .dvc .dvcignore
+6. git commit -m "Initialisation DVC"
+
+Après avoir placé data/raw/water_potability.csv :
+7. dvc add data/raw/water_potability.csv
+8. git add data/raw/water_potability.csv.dvc .gitignore
+9. git commit -m "Versionner le dataset"
+
+Remote local de démonstration :
+10. mkdir C:\dvc-storage
+11. dvc remote add -d storage C:\dvc-storage
+12. git add .dvc/config
+13. git commit -m "Configurer le remote DVC"
+14. dvc push
+
+Pipeline :
+15. dvc dag
+16. dvc repro
+17. dvc metrics show
+18. dvc plots show
+19. dvc push
+
+Sur un autre ordinateur : git clone <URL> ; cd Water_Quality_MLOps ; pip install -r requirements.txt ; dvc pull ; dvc repro
+
+Rappels : dvc add = suivre les données ; dvc push = envoyer vers remote ; dvc pull = récupérer ; dvc repro = exécuter les étapes nécessaires ; dvc dag = visualiser le pipeline ; dvc metrics show = afficher les métriques.
