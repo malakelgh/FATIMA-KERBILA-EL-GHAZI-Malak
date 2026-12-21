@@ -3,7 +3,7 @@
 Projet académique Bachelor IA & Data : prédire la potabilité de l'eau (`Potability`: 1 = potable, 0 = non potable) à partir de 9 mesures.
 
 ## Dataset
-Utiliser le dataset public Kaggle **Water Potability** (`water_potability.csv`, 3 276 lignes). Télécharger le CSV depuis Kaggle (rechercher « Water Potability ») puis le placer dans `data/raw/water_potability.csv`. Le dataset n'est pas inclus dans cette archive.
+Utiliser le dataset public Kaggle **Water Potability** (`water_potability.csv`, 3 276 lignes). Télécharger le CSV depuis Kaggle (https://www.kaggle.com/datasets/adityakadiwal/water-potability/discussion?sort=hotness) puis le placer dans `data/raw/water_potability.csv`. Le dataset n'est pas inclus dans cette archive.
 
 Variables : `ph`, `Hardness`, `Solids`, `Chloramines`, `Sulfate`, `Conductivity`, `Organic_carbon`, `Trihalomethanes`, `Turbidity`. Cible : `Potability`.
 
@@ -66,5 +66,3 @@ Ouvrir ensuite une Pull Request. GitHub Actions exécute les tests.
 
 ## Arborescence
 `data/raw` → `data/processed` → `models` → `reports`, avec les scripts `src/prepare.py`, `src/train.py`, `src/evaluate.py` et l'API `src/api.py`.
-
-**Limite :** ce modèle est pédagogique. Une prédiction ne remplace jamais une analyse réglementaire en laboratoire.
