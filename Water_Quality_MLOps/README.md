@@ -64,5 +64,4 @@ git push -u origin feature/pipeline
 ```
 Ouvrir ensuite une Pull Request. GitHub Actions exécute les tests.
 
-## Arborescence
-`data/raw` → `data/processed` → `models` → `reports`, avec les scripts `src/prepare.py`, `src/train.py`, `src/evaluate.py` et l'API `src/api.py`.
+
