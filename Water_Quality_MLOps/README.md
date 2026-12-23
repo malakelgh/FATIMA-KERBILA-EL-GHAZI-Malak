@@ -43,9 +43,9 @@ dvc metrics show
 dvc plots show
 dvc push
 ```
-- `prepare` : contrôle des colonnes, suppression des cibles absentes, imputation médiane, séparation stratifiée 80/20.
-- `train` : compare Decision Tree et Random Forest, suit les essais avec MLflow et sauvegarde le meilleur modèle selon le F1 sur le train.
-- `evaluate` : évalue sur le jeu test et crée JSON + matrice de confusion.
+- prepare : contrôle des colonnes, suppression des cibles absentes, imputation médiane, séparation stratifiée 80/20.
+- train : compare Decision Tree et Random Forest, suit les essais avec MLflow et sauvegarde le meilleur modèle selon le F1 sur le train.
+- evaluate : évalue sur le jeu test et crée JSON + matrice de confusion.
 
 ## API et tests
 ```powershell
