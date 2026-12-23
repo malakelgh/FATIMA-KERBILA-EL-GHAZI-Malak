@@ -5,7 +5,8 @@ Projet académique Bachelor IA & Data : prédire la potabilité de l'eau (`Potab
 ## Dataset
 Utiliser le dataset public Kaggle **Water Potability** (`water_potability.csv`, 3 276 lignes). Télécharger le CSV depuis Kaggle (https://www.kaggle.com/datasets/adityakadiwal/water-potability/discussion?sort=hotness) puis le placer dans `data/raw/water_potability.csv`. 
 
-Variables : `ph`, `Hardness`, `Solids`, `Chloramines`, `Sulfate`, `Conductivity`, `Organic_carbon`, `Trihalomethanes`, `Turbidity`. Cible : `Potability`.
+Variables : ph, Hardness, Solids, Chloramines, Sulfate, Conductivity, Organic_carbon, Trihalomethanes, Turbidity. 
+Cible : Potability.
 
 ## Installation Windows PowerShell
 ```powershell
